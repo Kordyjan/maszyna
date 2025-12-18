@@ -1,7 +1,9 @@
 //> using scala 3.lts
-//> using jvm "11"
+//> using jvm "17"
 
 //> using option -Wunused:all -Wvalue-discard
+
+//> using test.toolkit default
 
 //> using publish.organization "pro.kordyjan"
 //> using publish.name "maszyna"
